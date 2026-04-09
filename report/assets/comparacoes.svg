@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540">
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480.0" y="30" text-anchor="middle" font-size="22" fill="#101828">Comparacoes por Tamanho de Entrada</text>
+<text x="28" y="270.0" transform="rotate(-90 28 270.0)" text-anchor="middle" font-size="14" fill="#344054">Comparacoes</text>
+<line x1="90.0" y1="60" x2="90.0" y2="470" stroke="#eaecf0" />
+<text x="90.0" y="495" text-anchor="middle" font-size="12" fill="#475467">1000</text>
+<line x1="370.0" y1="60" x2="370.0" y2="470" stroke="#eaecf0" />
+<text x="370.0" y="495" text-anchor="middle" font-size="12" fill="#475467">5000</text>
+<line x1="650.0" y1="60" x2="650.0" y2="470" stroke="#eaecf0" />
+<text x="650.0" y="495" text-anchor="middle" font-size="12" fill="#475467">10000</text>
+<line x1="930.0" y1="60" x2="930.0" y2="470" stroke="#eaecf0" />
+<text x="930.0" y="495" text-anchor="middle" font-size="12" fill="#475467">50000</text>
+<line x1="90" y1="470.0" x2="930" y2="470.0" stroke="#eaecf0" />
+<text x="80" y="474.0" text-anchor="end" font-size="12" fill="#475467">8.7k</text>
+<line x1="90" y1="388.0" x2="930" y2="388.0" stroke="#eaecf0" />
+<text x="80" y="392.0" text-anchor="end" font-size="12" fill="#475467">81.4k</text>
+<line x1="90" y1="306.0" x2="930" y2="306.0" stroke="#eaecf0" />
+<text x="80" y="310.0" text-anchor="end" font-size="12" fill="#475467">763.0k</text>
+<line x1="90" y1="224.0" x2="930" y2="224.0" stroke="#eaecf0" />
+<text x="80" y="228.0" text-anchor="end" font-size="12" fill="#475467">7.2M</text>
+<line x1="90" y1="142.0" x2="930" y2="142.0" stroke="#eaecf0" />
+<text x="80" y="146.0" text-anchor="end" font-size="12" fill="#475467">67.0M</text>
+<line x1="90" y1="60.0" x2="930" y2="60.0" stroke="#eaecf0" />
+<text x="80" y="64.0" text-anchor="end" font-size="12" fill="#475467">628.1M</text>
+<line x1="90" y1="60" x2="90" y2="470" stroke="#101828" />
+<line x1="90" y1="470" x2="930" y2="470" stroke="#101828" />
+<polyline fill="none" stroke="#b42318" stroke-width="3" points="90.0,347.2040519637821 370.0,228.59525653755688 650.0,177.58548992920015 930.0,60.0" />
+<circle cx="90.0" cy="347.2040519637821" r="4" fill="#b42318" />
+<circle cx="370.0" cy="228.59525653755688" r="4" fill="#b42318" />
+<circle cx="650.0" cy="177.58548992920015" r="4" fill="#b42318" />
+<circle cx="930.0" cy="60.0" r="4" fill="#b42318" />
+<line x1="710" y1="42" x2="730" y2="42" stroke="#b42318" stroke-width="3" />
+<text x="736" y="46" font-size="12" fill="#344054">insertion_sort</text>
+<polyline fill="none" stroke="#175cd3" stroke-width="3" points="90.0,470.0 370.0,402.21061109255 650.0,373.61570215543946 930.0,308.21866891966516" />
+<circle cx="90.0" cy="470.0" r="4" fill="#175cd3" />
+<circle cx="370.0" cy="402.21061109255" r="4" fill="#175cd3" />
+<circle cx="650.0" cy="373.61570215543946" r="4" fill="#175cd3" />
+<circle cx="930.0" cy="308.21866891966516" r="4" fill="#175cd3" />
+<line x1="788" y1="42" x2="808" y2="42" stroke="#175cd3" stroke-width="3" />
+<text x="814" y="46" font-size="12" fill="#344054">merge_sort</text>
+<polyline fill="none" stroke="#027a48" stroke-width="3" points="90.0,462.181686229556 370.0,394.07297057077756 650.0,365.4425416062509 930.0,298.5366925409908" />
+<circle cx="90.0" cy="462.181686229556" r="4" fill="#027a48" />
+<circle cx="370.0" cy="394.07297057077756" r="4" fill="#027a48" />
+<circle cx="650.0" cy="365.4425416062509" r="4" fill="#027a48" />
+<circle cx="930.0" cy="298.5366925409908" r="4" fill="#027a48" />
+<line x1="866" y1="42" x2="886" y2="42" stroke="#027a48" stroke-width="3" />
+<text x="892" y="46" font-size="12" fill="#344054">quick_sort</text>
+</svg>

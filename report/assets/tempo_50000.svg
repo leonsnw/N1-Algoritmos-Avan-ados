@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520">
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="450.0" y="30" text-anchor="middle" font-size="22" fill="#101828">Tempo de Execucao para n = 50000</text>
+<text x="28" y="260.0" transform="rotate(-90 28 260.0)" text-anchor="middle" font-size="14" fill="#344054">Tempo (ms)</text>
+<line x1="90" y1="60" x2="90" y2="430" stroke="#101828" />
+<line x1="90" y1="430" x2="860" y2="430" stroke="#101828" />
+<line x1="90" y1="430.0" x2="860" y2="430.0" stroke="#eaecf0" />
+<text x="80" y="434.0" text-anchor="end" font-size="12" fill="#475467">0</text>
+<line x1="90" y1="356.0" x2="860" y2="356.0" stroke="#eaecf0" />
+<text x="80" y="360.0" text-anchor="end" font-size="12" fill="#475467">60.8k</text>
+<line x1="90" y1="282.0" x2="860" y2="282.0" stroke="#eaecf0" />
+<text x="80" y="286.0" text-anchor="end" font-size="12" fill="#475467">121.5k</text>
+<line x1="90" y1="208.0" x2="860" y2="208.0" stroke="#eaecf0" />
+<text x="80" y="212.0" text-anchor="end" font-size="12" fill="#475467">182.3k</text>
+<line x1="90" y1="134.0" x2="860" y2="134.0" stroke="#eaecf0" />
+<text x="80" y="138.0" text-anchor="end" font-size="12" fill="#475467">243.1k</text>
+<line x1="90" y1="60.0" x2="860" y2="60.0" stroke="#eaecf0" />
+<text x="80" y="64.0" text-anchor="end" font-size="12" fill="#475467">303.8k</text>
+<rect x="142.84313725490196" y="60.0" width="150.98039215686276" height="370.0" fill="#b42318" />
+<text x="218.33333333333334" y="450" text-anchor="middle" font-size="12" fill="#475467">insertion_sort</text>
+<text x="218.33333333333334" y="52.0" text-anchor="middle" font-size="12" fill="#101828">303.8k</text>
+<rect x="399.5098039215686" y="429.4169912390969" width="150.98039215686276" height="0.5830087609030934" fill="#175cd3" />
+<text x="475.0" y="450" text-anchor="middle" font-size="12" fill="#475467">merge_sort</text>
+<text x="475.0" y="421.4169912390969" text-anchor="middle" font-size="12" fill="#101828">479</text>
+<rect x="656.1764705882354" y="429.5695664855988" width="150.98039215686276" height="0.43043351440119537" fill="#027a48" />
+<text x="731.6666666666667" y="450" text-anchor="middle" font-size="12" fill="#475467">quick_sort</text>
+<text x="731.6666666666667" y="421.5695664855988" text-anchor="middle" font-size="12" fill="#101828">353</text>
+</svg>

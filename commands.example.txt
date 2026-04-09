@@ -1,0 +1,14 @@
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+python generate_datasets.py
+python run_experiments.py
+
+python run_experiments.py --algorithms insertion_sort merge_sort quick_sort
+python run_experiments.py --sizes 1000 5000 --repetitions 2
+
+docker compose up -d
+export OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:4317
+export OTEL_EXPORTER_OTLP_INSECURE=true
+python run_experiments.py
